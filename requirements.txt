@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+chromadb
+langchain-core
+langchain-community
+langchain-groq
+langchain-chroma
+langchain-text-splitters
