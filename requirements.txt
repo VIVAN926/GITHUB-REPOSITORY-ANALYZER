@@ -1,0 +1,17 @@
+# Web framework & server
+fastapi
+uvicorn[standard]
+
+# LangChain ecosystem
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+
+# Embeddings backend (used by HuggingFaceEmbeddings)
+sentence-transformers
+
+# Utilities
+requests
+python-dotenv
